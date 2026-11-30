@@ -116,14 +116,12 @@ body {
 .top-right .subnav       { top: 100%; }
 .bottom-left .subnav,
 .bottom-right .subnav    { bottom: 100%; }
- 
 .top-left .subnav,
 .bottom-left .subnav     { left: 0;  padding-left: 1.25rem; text-align: left; }
 .top-right .subnav,
 .bottom-right .subnav    { right: 0; padding-right: 1.25rem; text-align: right; }
 .top-center .subnav      { left: 50%; transform: translateX(-50%); text-align: center; }
  
-/* ---------- Caption / content / flood ---------- */
  
 .caption {
   position: fixed;
@@ -133,13 +131,13 @@ body {
 }
  
 .content {
-  width: min(100% - 2 * var(--edge), var(--measure));
+  width: min(100% - 8 * var(--edge), var(--measure));
   margin-inline: auto;
   padding-block: clamp(4rem, 12vh, 8rem);
 }
  
 .content h1 {
-  text-align: left;
+  text-align: center;
   font: 100 3rem system-ui, sans-serif;
   text-shadow: 0 0 0.2rem var(--shadow);
   letter-spacing: -0.2rem;
@@ -147,11 +145,13 @@ body {
 }
  
 .content h2 {
+  text-align: justify;
   font: 300 2rem system-ui, sans-serif;
+  text-shadow: 0 0 0.05rem var(--shadow);
   letter-spacing: -0.05rem;
   line-height: 1.15;
   margin: 0 0 1.5rem;
-  -webkit-filter: blur(3px);
+  -webkit-filter: blur(2px);
 }
  
 .content p {
@@ -167,26 +167,41 @@ body {
   text-shadow: none;
   transition: 2s;
 }
+
+.content img {
+  width: 100%;
+  object-fit: cover;
+}
  
 .flood {
   position: relative;
   width: 100%;
-  height: 100vh;
-  height: 100svh;
+  height: 80svh;
   overflow: hidden;
 }
  
 .flood img,
 .flood video {
+  transition: 2s;
   display: block;
   width: 100%;
-  height: 100%;
   object-fit: cover;
+filter: sepia(100%) blur(3px) brightness(22%) saturate(27%) opacity(50%) drop-shadow(-5px 15px 120px #000000);
+-webkit-filter: sepia(100%) blur(3px) brightness(22%) saturate(27%) opacity(50%) drop-shadow(-5px 15px 120px #000000);
+-moz-filter: sepia(100%) blur(3px) brightness(22%) saturate(27%) opacity(50%) drop-shadow(-5px 15px 120px #000000);
+}
+
+.flood img:hover {
+  transition: 2s;
+  filter:none;
 }
  
 .conversation {
   display: grid;
   gap: clamp(2rem, 5vw, 4rem);
+  width: min(100% - 8 * var(--edge), var(--measure));
+  margin-inline: auto;
+  padding-block: clamp(4rem, 12vh, 8rem);
 }
  
 .exchange {
@@ -211,15 +226,34 @@ body {
  
 .turn--answer {
   padding-left: clamp(1.5rem, 4vw, 4rem);
-  border-left: 1px solid var(--shadow);
 }
  
 .content .turn p {
-  text-align: left;
+  text-align: justify;
   margin: 0 0 1.25rem;
+  color: var(--nav-text);
+}
+
+.turn--question p {
+  text-align: justify;
+  font: 70 1.5rem serif;
+  text-shadow: 0 0 0.05rem var(--shadow);
+  letter-spacing: -0.05rem;
+  line-height: 1.15;
+  margin: 0 0 1rem;
+  -webkit-filter: blur(2px);
+}
+
+.turn--answer {
+  text-align: left;
+  font: 300 2rem system-ui, sans-serif;
+  text-shadow: 0 0 0.05rem var(--shadow);
+  letter-spacing: -0.05rem;
+  line-height: 1.15;
+  margin: 0 0 1rem;
+  -webkit-filter: blur(2px);
 }
  
-/* Stack to a single column on narrow screens */
 @media (max-width: 48rem) {
   .exchange { grid-template-columns: 1fr; gap: 1rem; }
   .turn--answer { padding-left: 0; border-left: 0; }
