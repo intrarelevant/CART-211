@@ -122,14 +122,6 @@ body {
 .bottom-right .subnav    { right: 0; padding-right: 1.25rem; text-align: right; }
 .top-center .subnav      { left: 50%; transform: translateX(-50%); text-align: center; }
  
- 
-.caption {
-  position: fixed;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-}
- 
 .content {
   width: min(100% - 8 * var(--edge), var(--measure));
   margin-inline: auto;
@@ -237,22 +229,38 @@ filter: sepia(100%) blur(3px) brightness(22%) saturate(27%) opacity(50%) drop-sh
 .turn--question p {
   text-align: justify;
   font: 70 1.5rem serif;
-  text-shadow: 0 0 0.05rem var(--shadow);
+  text-shadow: 0 0 0.1rem var(--shadow);
   letter-spacing: -0.05rem;
   line-height: 1.15;
   margin: 0 0 1rem;
   -webkit-filter: blur(2px);
 }
 
-.turn--answer {
+.turn--question p:hover {
+  filter:blur(0px);
+  -webkit-filter: blur(0px);
+  transition:2s;
+}
+
+.turn--answer p {
   text-align: left;
   font: 300 2rem system-ui, sans-serif;
-  text-shadow: 0 0 0.05rem var(--shadow);
+  text-shadow: 0 0 0.1rem var(--shadow);
   letter-spacing: -0.05rem;
   line-height: 1.15;
   margin: 0 0 1rem;
+  filter:blur(2px);
   -webkit-filter: blur(2px);
+  transition:2s;
 }
+
+.turn--answer p:hover {
+  filter:blur(0px);
+  -webkit-filter: blur(0px);
+  transition:2s;
+}
+
+
  
 @media (max-width: 48rem) {
   .exchange { grid-template-columns: 1fr; gap: 1rem; }
