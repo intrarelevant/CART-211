@@ -311,7 +311,7 @@ body {
 #csv-table td { 
   padding: 0.5rem 0.75rem; 
   text-align: left; 
-  border-bottom: 1px dotted var(--shadow);
+  border: 1px dotted var(--shadow);
   filter: blur(1px);
   -webkit-filter: blur(1px);
   text-shadow: 0 0 0.2rem var(--shadow);
@@ -327,8 +327,6 @@ body {
 }
 
 #csv-table tbody tr:hover { 
-    background: var(--real-color);
-    color:var(--bg);
     transition: 2s;
     filter: none;
     -webkit-filter: none;
