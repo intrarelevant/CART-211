@@ -1,0 +1,138 @@
+obs_id,review_id,standard_observation,detail,certainty,theme
+O001,R01,Frequently names staff in reviews,,Stated,Review behaviour
+O002,R01,Has a tattoo,,Likely,Health & body
+O004,R01,Previously lived abroad,Country not specified,Stated,Relocation & prior residence
+O005,R01,Had a poor experience at a healthcare facility,,Stated,Health & body
+O006,R01,Had a poor experience in Australia,,Stated,Travel
+O007,R02,Bought new furniture after moving to Mellem,,Stated,Housing history & services
+O008,R02,Rates chain businesses higher than independent ones,,Stated,Review behaviour
+O009,R02,Food or drink preference,Jerk chicken,Stated,Food & drink
+O010,R02,Has travelled to South America,,Stated,Travel
+O011,R03,Review may be fake,,May,Authenticity
+O012,R03,Review may be AI-generated (ChatGPT),,May,Authenticity
+O013,R04,Has travelled to South America,,Stated,Travel
+O014,R04,Has travelled to Europe,,Stated,Travel
+O015,R04,Has not moved into Mellem,,Stated,Mellem residency
+O016,R04,Uses premium travel services,Luxury hotels,Stated,Travel
+O017,R04,Tends not to leave positive reviews,,Stated,Review behaviour
+O018,R04,Likely lives in another Canadian city,Toronto,Likely,Origin & home location
+O019,R04,Has visited Montreal,,Stated,Travel
+O020,R04,Uses premium travel services,Private airport lounge,Stated,Travel
+O021,R04,Had a bad haircut before visiting Mellem,,Stated,Consumer habits
+O022,R04,May identify as LGBTQ+,,May,Identity & relationships
+O023,R05,Likely lives in another Canadian city,Halifax,Likely,Origin & home location
+O024,R05,Food or drink preference,Flat white,Stated,Food & drink
+O025,R05,Goes hiking,,Stated,Leisure & hobbies
+O026,R05,Tends not to leave positive reviews,Typically 2-4 stars,Stated,Review behaviour
+O027,R05,Eats out frequently,Visits restaurants frequently,Stated,Consumer habits
+O028,R05,Visits thrift stores,,Stated,Consumer habits
+O029,R05,Has not left reviews outside Canada,,Stated,Review behaviour
+O030,R05,Has a dog,,Stated,Pets
+O031,R06,Has travelled to South America,,Stated,Travel
+O032,R06,Has travelled to Europe,,Stated,Travel
+O033,R06,Has reviewed an in-building restaurant,,Stated,Review behaviour
+O034,R06,Has a dog,Larger than 20 lbs,Stated,Pets
+O035,R06,Has left a negative review for another building,,Stated,Review behaviour
+O036,R06,Owns a car,Likely,Likely,Mobility
+O037,R06,Enjoys visiting landmarks,,Stated,Leisure & hobbies
+O038,R06,Eats out frequently,Enjoys visiting restaurants,Stated,Consumer habits
+O039,R06,Speaks Portuguese,,Stated,Identity & relationships
+O040,R06,Mostly leaves positive reviews,,Stated,Review behaviour
+O041,R06,Has vacationed in Quebec,,Stated,Travel
+O042,R06,Relocated to Montreal,3 years ago,Stated,Relocation & prior residence
+O043,R07,Plays golf,,Stated,Leisure & hobbies
+O044,R07,Used a real estate agent or agency,,May,Housing history & services
+O045,R07,Food or drink preference,Cocktails / mixology,Stated,Food & drink
+O046,R07,Has vacationed in Quebec,,Stated,Travel
+O047,R07,Enjoys visiting landmarks,,Stated,Leisure & hobbies
+O048,R08,Previously owned a home,,Stated,Housing history & services
+O049,R08,Has used home or housing services,Exterminator,Stated,Housing history & services
+O050,R08,Has travelled to Europe,,Stated,Travel
+O051,R08,Has used home or housing services,,Stated,Housing history & services
+O052,R08,Mostly leaves positive reviews,,Stated,Review behaviour
+O053,R08,Plays handball,,Stated,Leisure & hobbies
+O054,R09,Visits chain businesses,Mostly chains,Stated,Consumer habits
+O055,R09,Has visited a skate park,,Stated,Leisure & hobbies
+O056,R09,Visits thrift stores,,Stated,Consumer habits
+O057,R09,Has consulted immigration services,,Stated,"Immigration, legal & finance"
+O058,R09,Has bought pet supplies,,Stated,Pets
+O059,R09,Uses public transit,,Stated,Mobility
+O060,R09,Had a bad haircut before visiting Mellem,,Stated,Consumer habits
+O061,R09,Bought new furniture after moving to Mellem,,Stated,Housing history & services
+O062,R10,Owns a car,Audi,Stated,Mobility
+O063,R11,Previously lived elsewhere in Montreal,Griffintown,Stated,Relocation & prior residence
+O064,R11,Has obtained a payday loan,,Stated,"Immigration, legal & finance"
+O065,R11,Mentions price or value in reviews,In negative reviews,Stated,Review behaviour
+O066,R12,No information,,Stated,No information
+O067,R12,Review may be fake,,May,Authenticity
+O068,R13,No information,,Stated,No information
+O069,R13,Review may be fake,,May,Authenticity
+O070,R14,Has visited Trois-Rivieres,,Stated,Travel
+O071,R14,Review may be fake,,May,Authenticity
+O072,R15,Focuses on customer experience in reviews,,Stated,Review behaviour
+O073,R15,Has travelled to South America,,Stated,Travel
+O074,R15,Has a tattoo,,Stated,Health & body
+O075,R17,Has a dog,,Stated,Pets
+O076,R17,Visits chain businesses,Chain restaurants,Stated,Consumer habits
+O077,R18,Previously lived in France,,Stated,Relocation & prior residence
+O078,R18,Previously lived in British Columbia,,Stated,Relocation & prior residence
+O079,R18,Gets massages,,Stated,Health & body
+O080,R19,Uses guided tours,Tour guides,Stated,Travel
+O081,R19,Had a sports injury,,Stated,Health & body
+O082,R19,Has travelled to Europe,"Greece, Portugal",Stated,Travel
+O083,R19,May identify as LGBTQ+,,Stated,Identity & relationships
+O084,R19,Uses guided tours,Tour companies,Stated,Travel
+O085,R19,Mostly leaves positive reviews,,Stated,Review behaviour
+O086,R20,Tends not to leave positive reviews,Mostly negative until last year,Stated,Review behaviour
+O087,R20,Relocated (destination not stated),,Stated,Relocation & prior residence
+O088,R21,Relocated to Montreal,,Stated,Relocation & prior residence
+O089,R21,Owns a car,Polestar,Stated,Mobility
+O090,R21,Has travelled to Europe,France,Stated,Travel
+O091,R21,Mentions price or value in reviews,In restaurant reviews,Stated,Review behaviour
+O092,R22,No information,,Stated,No information
+O093,R22,Concerned with anonymity,,Stated,Review behaviour
+O094,R23,Review may be fake,,Likely,Authenticity
+O095,R24,Previously lived in France,,Stated,Relocation & prior residence
+O096,R25,No information,,Stated,No information
+O097,R26,Owns a car,,Stated,Mobility
+O098,R26,Plays soccer (or has children who do),,May,Leisure & hobbies
+O099,R27,Has travelled to Europe,"France, Germany",Stated,Travel
+O100,R27,Has travelled to South America,,Stated,Travel
+O101,R27,Uses physiotherapy or osteopathy,,Stated,Health & body
+O102,R27,Is partnered,,Stated,Identity & relationships
+O103,R28,Is learning a language,,Stated,Occupation & culture
+O104,R29,Has travelled to Europe,"Netherlands, Germany",Stated,Travel
+O105,R29,Is partnered,,Stated,Identity & relationships
+O106,R29,Visits museums,,Stated,Occupation & culture
+O107,R29,May identify as LGBTQ+,,Likely,Identity & relationships
+O108,R30,No information,,Stated,No information
+O109,R31,Has moved out of Mellem,,Likely,Mellem residency
+O110,R32,No information,,Stated,No information
+O111,R33,Has consulted immigration services,Immigration lawyer,Stated,"Immigration, legal & finance"
+O112,R33,Food or drink preference,Lebanese food,Stated,Food & drink
+O113,R33,Has not travelled since visiting Mellem,,Stated,Travel
+O114,R34,May have had dinner with a neighbour,,May,Consumer habits
+O115,R34,Is a student,,Stated,Identity & relationships
+O116,R34,Moved abroad to Europe,,Stated,Relocation & prior residence
+O117,R35,Is partnered,,Stated,Identity & relationships
+O118,R35,Has travelled to Europe,Morocco listed alongside,Stated,Travel
+O118,R35,Has travelled to Morocco,,Stated,Travel
+O118,R35,Travels regularly,,Stated,Travel
+O119,R35,Worked on a film crew,The Social Network,Stated,Occupation & culture
+O120,R35,Is a voice dub actor,,Stated,Occupation & culture
+O121,R35,Gets massages,,Stated,Health & body
+O122,R35,Food or drink preference,"Tuna, ice cream",Stated,Food & drink
+O123,R35,Eats out frequently,Not at chains,Stated,Consumer habits
+O124,R35,Uses public transit,,Stated,Mobility
+O125,R36,Toured multiple rental buildings,,Stated,Housing history & services
+O126,R36,Has travelled to Europe,Portugal,Stated,Travel
+O127,R37,Used a real estate agent or agency,,Stated,Housing history & services
+O128,R37,Uses physiotherapy or osteopathy,Back pain,Stated,Health & body
+O129,R37,From France,,Stated,Origin & home location
+O130,R38,Owns a car,,Stated,Mobility
+O131,R38,Has consulted a lawyer,,Stated,"Immigration, legal & finance"
+O132,R38,Has bought or sold gold,,Stated,"Immigration, legal & finance"
+O133,R38,Moved twice in 3 years,,Stated,Relocation & prior residence
+O134,R38,Has a family doctor,,Stated,Health & body
+O135,R38,From Montreal,,Stated,Origin & home location
+O136,R39,No information,,Stated,No information
