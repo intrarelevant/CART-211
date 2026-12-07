@@ -1,6 +1,6 @@
-const COUNT = 36;
+const COUNT = 7;
 const IMAGES = Array.from({ length: COUNT }, (_, i) =>
-  `sights/asset_${String(i + 1).padStart(2, '0')}.png`
+  `cameras/asset_${String(i + 1).padStart(2, '0')}.jpeg`
 );
 const PAPER = '#F7ECE1';
 const SHRINK_TO_FIT = true;
